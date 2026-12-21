@@ -1,11 +1,15 @@
 <div align="center">
 
-<!-- Header Banner (section=header first to prevent § entity conversion) -->
-<img width="100%" src="https://capsule-render.vercel.app/api?section=header&type=waving&color=0:020617,35:0F172A,70:164E63,100:0891B2&height=230&text=NeuroScan&fontSize=72&fontColor=FFFFFF&fontAlignY=37&desc=EXPLAINABLE%20AI%20FOR%20BRAIN%20MRI%20CLASSIFICATION%2C%20DETECTION%20%26%20SEGMENTATION&descSize=13&descAlignY=62&descColor=67E8F9&animation=fadeIn" alt="NeuroScan Banner"/>
+<br/>
 
-<!-- Animated Subtitle (center=true first to prevent ¢ entity conversion) -->
+<img src="https://img.shields.io/badge/EXPLAINABLE_AI_•_MEDICAL_IMAGING-0891B2?style=for-the-badge" alt="Explainable AI"/>
+
+# **NeuroScan**
+
+### **Explainable AI System for Brain Tumor Classification, Detection & Segmentation**
+
 <a href="https://github.com/Yogesh-w7">
-  <img src="https://readme-typing-svg.demolab.com?center=true&vCenter=true&font=JetBrains+Mono&weight=600&size=14&duration=2500&pause=900&color=22D3EE&width=700&lines=DenseNet121+Transfer+Learning+%E2%80%A2+97%25+Classification+Accuracy;1%2C083+MRI+Evaluation+Samples+%E2%80%A2+0.999+Best+ROC-AUC;YOLO+Tumor+Localization+%2B+SAM+Region+Segmentation;Flask-Based+End-to-End+Medical+AI+Application" alt="NeuroScan Highlights"/>
+  <img src="https://readme-typing-svg.demolab.com?center=true&vCenter=true&font=JetBrains+Mono&weight=600&size=14&duration=2500&pause=900&color=0891B2&width=680&lines=DenseNet121+Transfer+Learning+%E2%80%A2+97%25+Classification+Accuracy;1%2C083+MRI+Evaluation+Samples+%E2%80%A2+0.999+Best+ROC-AUC;YOLO+Tumor+Localization+%2B+SAM+Region+Segmentation;Flask-Based+End-to-End+Medical+AI+Application" alt="NeuroScan Highlights"/>
 </a>
 
 <br/><br/>
@@ -13,20 +17,20 @@
 <!-- Primary Action Buttons -->
 <p>
   <a href="#key-highlights">
-    <img src="https://img.shields.io/badge/PROJECT_OVERVIEW-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Overview"/>
+    <img src="https://img.shields.io/badge/OVERVIEW-Project_Summary-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Overview"/>
   </a>
   <a href="#model-performance">
     <img src="https://img.shields.io/badge/METRICS-97%25_Accuracy-10B981?style=for-the-badge&logo=target&logoColor=white" alt="Metrics"/>
   </a>
   <a href="#visual-results">
-    <img src="https://img.shields.io/badge/RESULTS_GALLERY-View_Outputs-4F46E5?style=for-the-badge&logo=opencv&logoColor=white" alt="Results Gallery"/>
+    <img src="https://img.shields.io/badge/GALLERY-6_Visual_Outputs-4F46E5?style=for-the-badge&logo=opencv&logoColor=white" alt="Gallery"/>
   </a>
-  <a href="#quick-start">
-    <img src="https://img.shields.io/badge/QUICK_START-Run_Locally-0F172A?style=for-the-badge&logo=python&logoColor=white" alt="Quick Start"/>
+  <a href="#roadmap">
+    <img src="https://img.shields.io/badge/ROADMAP-Status_%26_Plans-0891B2?style=for-the-badge" alt="Roadmap"/>
   </a>
 </p>
 
-<!-- Tech Stack Badges -->
+<!-- Core Tech Badges -->
 <p>
   <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
@@ -37,15 +41,15 @@
   <img src="https://img.shields.io/badge/Flask-0F172A?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
 </p>
 
-<!-- Pill Navigation -->
+<!-- Section Navigation Pills -->
 <p>
   <a href="#key-highlights"><img src="https://img.shields.io/badge/Highlights-1E293B?style=flat-square" alt="Highlights"/></a>
   <a href="#features"><img src="https://img.shields.io/badge/Features-1E293B?style=flat-square" alt="Features"/></a>
   <a href="#model-performance"><img src="https://img.shields.io/badge/Performance-1E293B?style=flat-square" alt="Performance"/></a>
   <a href="#visual-results"><img src="https://img.shields.io/badge/Results-1E293B?style=flat-square" alt="Results"/></a>
   <a href="#tech-stack"><img src="https://img.shields.io/badge/Tech_Stack-1E293B?style=flat-square" alt="Tech Stack"/></a>
-  <a href="#quick-start"><img src="https://img.shields.io/badge/Quick_Start-1E293B?style=flat-square" alt="Quick Start"/></a>
   <a href="#roadmap"><img src="https://img.shields.io/badge/Roadmap-1E293B?style=flat-square" alt="Roadmap"/></a>
+  <a href="#disclaimer"><img src="https://img.shields.io/badge/Disclaimer-1E293B?style=flat-square" alt="Disclaimer"/></a>
 </p>
 
 <br/>
@@ -62,10 +66,10 @@
 
 **NeuroScan** is an end-to-end Explainable AI brain MRI analysis application engineered with **TensorFlow**, **YOLO**, **Segment Anything Model (SAM)**, **OpenCV**, and **Flask**.
 
-- **Transfer Learning at Scale:** Customized an ImageNet-pretrained **DenseNet121** backbone with selective layer unfreezing, dropout regularization, and fine-tuning to achieve **97% classification accuracy** across **1,083 MRI scans**.
-- **Beyond Black-Box Classification:** Combined 4-class prediction with **YOLO** tumor localization and **SAM** segmentation masks to deliver visually interpretable outputs.
-- **Production-Style Web Workflow:** Built a **Flask** application supporting image upload validation, inference orchestration, visual result rendering, and patient analysis history tracking.
-- **Rigorous Evaluation:** Validated using class-wise precision, recall, F1-score, confusion matrix, and multi-class ROC-AUC curves (up to **0.999**).
+- **Transfer Learning:** Customized an ImageNet-pretrained **DenseNet121** backbone with selective layer unfreezing, dropout regularization, and fine-tuning to achieve **97% classification accuracy** across **1,083 MRI scans**.
+- **Interpretable Outputs:** Combined 4-class prediction with **YOLO** tumor localization and **SAM** segmentation masks to move beyond black-box classification.
+- **Integrated Web Workflow:** Built a **Flask** application supporting MRI upload validation, inference orchestration, result visualization, and patient analysis history tracking.
+- **Thorough Evaluation:** Validated using class-wise precision, recall, F1-score, confusion matrix, and multi-class ROC-AUC curves (up to **0.999**).
 
 ---
 
@@ -104,7 +108,7 @@
 - Selective layer unfreezing with a **reduced learning rate** during fine-tuning
 - 4-class **Softmax** output layer
 
-| Class | Label | Description |
+| # | Class | Description |
 | :---: | :---: | :--- |
 | **01** | <img src="https://img.shields.io/badge/Glioma-0891B2?style=flat-square" alt="Glioma"/> | Glioma tumor category |
 | **02** | <img src="https://img.shields.io/badge/Meningioma-4F46E5?style=flat-square" alt="Meningioma"/> | Meningioma tumor category |
@@ -151,7 +155,7 @@
 
 ## Visual Results
 
-*All screenshots are displayed at uniform dimensions (`420×280`) — click any image to open full resolution.*
+*All 6 outputs are rendered at uniform size (`420×280`) — click any image to open full resolution.*
 
 <div align="center">
 
@@ -173,6 +177,22 @@
     </td>
   </tr>
   <tr>
+    <th width="50%">Confusion Matrix</th>
+    <th width="50%">Classification Result</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://res.cloudinary.com/dyelgucps/image/upload/v1797845824/Screenshot_2026-12-21_145242_bjgyk4.png">
+        <img src="https://res.cloudinary.com/dyelgucps/image/upload/v1797845824/Screenshot_2026-12-21_145242_bjgyk4.png" width="420" height="280" alt="Confusion Matrix"/>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://res.cloudinary.com/dyelgucps/image/upload/v1797845824/Screenshot_2026-12-21_145327_vholl0.png">
+        <img src="https://res.cloudinary.com/dyelgucps/image/upload/v1797845824/Screenshot_2026-12-21_145327_vholl0.png" width="420" height="280" alt="Classification Result"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
     <th width="50%">YOLO — Tumor Detection</th>
     <th width="50%">SAM — Region Segmentation</th>
   </tr>
@@ -190,21 +210,6 @@
   </tr>
 </table>
 
-<br/>
-
-<table>
-  <tr>
-    <th>Confusion Matrix — Class-Wise Predictions</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://res.cloudinary.com/dyelgucps/image/upload/v1797845824/Screenshot_2026-12-21_145242_bjgyk4.png">
-        <img src="https://res.cloudinary.com/dyelgucps/image/upload/v1797845824/Screenshot_2026-12-21_145242_bjgyk4.png" width="420" height="280" alt="Confusion Matrix"/>
-      </a>
-    </td>
-  </tr>
-</table>
-
 </div>
 
 ---
@@ -217,53 +222,6 @@
 | **Deep Learning** | <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/> <img src="https://img.shields.io/badge/DenseNet121-0891B2?style=flat-square" alt="DenseNet121"/> <img src="https://img.shields.io/badge/ImageNet_Transfer_Learning-0F172A?style=flat-square" alt="ImageNet"/> |
 | **Detection & Segmentation** | <img src="https://img.shields.io/badge/YOLO-7C3AED?style=flat-square" alt="YOLO"/> <img src="https://img.shields.io/badge/SAM-6366F1?style=flat-square" alt="SAM"/> <img src="https://img.shields.io/badge/OpenCV-16A34A?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/> |
 | **Web & Evaluation** | <img src="https://img.shields.io/badge/Flask-0F172A?style=flat-square&logo=flask&logoColor=white" alt="Flask"/> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/> <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib"/> |
-
-<details>
-<summary><b>Browse Project Structure</b></summary>
-
-<br/>
-
-```text
-NeuroScan/
-├── backend/
-│   ├── app.py                # Flask entry point
-│   ├── models/               # DenseNet121, YOLO & SAM loaders
-│   └── utils/                # Validation & preprocessing helpers
-├── frontend/                 # Templates & static assets
-├── training/
-│   ├── train.py              # Transfer learning & fine-tuning script
-│   └── evaluation.py         # Metrics, confusion matrix & ROC plots
-├── results/                  # Saved evaluation visualizations
-├── screenshots/              # Detection & segmentation outputs
-├── requirements.txt          # Dependencies
-├── README.md                 # Documentation
-└── .gitignore
-```
-
-<sub>Illustrative layout — adjust paths to match your exact repository tree.</sub>
-
-</details>
-
----
-
-## Quick Start
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd NeuroScan
-
-# Create & activate virtual environment (Windows PowerShell)
-python -m venv venv
-.\venv\Scripts\Activate.ps1
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Place trained DenseNet121, YOLO & SAM weights in expected folders, then run:
-python app.py
-```
-
-<sub>If your Flask entry point lives inside <code>backend/</code>, run <code>python backend/app.py</code>.</sub>
 
 ---
 
@@ -289,8 +247,6 @@ python app.py
 
 ---
 
-## Author
-
 <div align="center">
 
 ### **Yogesh Waghmare**
@@ -309,8 +265,5 @@ python app.py
 <a href="#neuroscan">
   <img src="https://img.shields.io/badge/Back_to_Top-↑-1E293B?style=flat-square" alt="Back to Top"/>
 </a>
-
-<!-- Footer Wave (section=footer first to prevent § entity conversion) -->
-<img width="100%" src="https://capsule-render.vercel.app/api?section=footer&type=waving&color=0:020617,50:164E63,100:0891B2&height=110" alt="Footer"/>
 
 </div>

@@ -1,31 +1,46 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?section=header&type=waving&color=0:020617,40:0F2942,100:0891B2&height=230&text=NeuroScan&fontSize=76&fontColor=FFFFFF&fontAlignY=38&desc=EXPLAINABLE%20AI%20%7C%20MEDICAL%20IMAGE%20INTELLIGENCE&descSize=14&descAlignY=62&descColor=BAE6FD&animation=fadeIn" width="100%" alt="NeuroScan"/>
+<!-- Header Banner -->
+<img width="100%" src="https://capsule-render.vercel.app/api?section=header&type=waving&color=0:020617,40:0F2942,100:0891B2&height=240&text=NeuroScan&fontSize=76&fontColor=FFFFFF&fontAlignY=37&desc=EXPLAINABLE%20AI%20%7C%20MEDICAL%20IMAGE%20INTELLIGENCE&descSize=14&descAlignY=62&descColor=BAE6FD&animation=fadeIn" alt="NeuroScan Banner"/>
 
-<br/>
+<!-- Domain & Category Badges -->
+<p>
+  <img src="https://img.shields.io/badge/DOMAIN-EXPLAINABLE_AI-0891B2?style=for-the-badge&labelColor=0F172A" alt="Explainable AI"/>
+  <img src="https://img.shields.io/badge/APPLICATION-MEDICAL_IMAGING-164E63?style=for-the-badge&labelColor=0F172A" alt="Medical Imaging"/>
+  <img src="https://img.shields.io/badge/AREA-COMPUTER_VISION-4F46E5?style=for-the-badge&labelColor=0F172A" alt="Computer Vision"/>
+  <img src="https://img.shields.io/badge/DEPLOYMENT-FLASK_WEB_APP-334155?style=for-the-badge&logo=flask&logoColor=white&labelColor=0F172A" alt="Flask"/>
+</p>
 
-<img src="https://img.shields.io/badge/RESEARCH_DOMAIN-EXPLAINABLE_AI-0891B2?style=for-the-badge" alt="Explainable AI"/>
-<img src="https://img.shields.io/badge/APPLICATION-MEDICAL_IMAGING-164E63?style=for-the-badge" alt="Medical Imaging"/>
-<img src="https://img.shields.io/badge/FRAMEWORK-FLASK-334155?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
+<!-- Value Proposition -->
+<h3>An Integrated Deep Learning Framework for Brain MRI Classification, Tumor Localization & Segmentation</h3>
+
+<!-- Animated Technical Highlights -->
+<a href="#key-highlights">
+  <img src="https://readme-typing-svg.demolab.com?center=true&vCenter=true&font=JetBrains+Mono&weight=600&size=14&duration=2600&pause=1000&color=22D3EE&width=720&lines=DenseNet121+Transfer+Learning+%E2%80%A2+Fine-Tuned+for+4+Classes;YOLO+Object+Detection+%E2%80%A2+Tumor+Region+Localization;Segment+Anything+Model+(SAM)+%E2%80%A2+Pixel-Level+Masks;97%25+Accuracy+%7C+1%2C083+MRI+Samples+%7C+0.999+Best+ROC-AUC" alt="NeuroScan Highlights"/>
+</a>
 
 <br/><br/>
 
-**An Integrated Deep Learning Framework for Brain MRI Classification, Tumor Localization and Segmentation**
+<!-- Interactive Section Navigation Buttons -->
+<p>
+  <a href="#key-highlights"><img src="https://img.shields.io/badge/01_OVERVIEW-0F172A?style=for-the-badge" alt="01 Overview"/></a>
+  <a href="#system-architecture"><img src="https://img.shields.io/badge/02_ARCHITECTURE-0F172A?style=for-the-badge" alt="02 Architecture"/></a>
+  <a href="#model-performance"><img src="https://img.shields.io/badge/03_PERFORMANCE-0F172A?style=for-the-badge" alt="03 Performance"/></a>
+  <a href="#visual-results"><img src="https://img.shields.io/badge/04_RESULTS-0F172A?style=for-the-badge" alt="04 Results"/></a>
+  <a href="#tech-stack"><img src="https://img.shields.io/badge/05_TECH_STACK-0F172A?style=for-the-badge" alt="05 Tech Stack"/></a>
+  <a href="#roadmap"><img src="https://img.shields.io/badge/06_ROADMAP-0F172A?style=for-the-badge" alt="06 Roadmap"/></a>
+</p>
 
-<br/>
+<!-- Recruiter KPI Metric Strip -->
+<p>
+  <img src="https://img.shields.io/badge/Accuracy-97%25-10B981?style=flat-square&labelColor=0F172A" alt="97% Accuracy"/>
+  <img src="https://img.shields.io/badge/Best_ROC--AUC-0.999-0EA5E9?style=flat-square&labelColor=0F172A" alt="0.999 Best ROC-AUC"/>
+  <img src="https://img.shields.io/badge/Evaluation_Set-1%2C083_MRIs-0891B2?style=flat-square&labelColor=0F172A" alt="1,083 MRI Samples"/>
+  <img src="https://img.shields.io/badge/Classes-4_Categories-6366F1?style=flat-square&labelColor=0F172A" alt="4 Classes"/>
+  <img src="https://img.shields.io/badge/Author-Yogesh_Waghmare-334155?style=flat-square&labelColor=0F172A&logo=github&logoColor=white" alt="Author"/>
+</p>
 
-<a href="#key-highlights"><img src="https://img.shields.io/badge/01_OVERVIEW-0F172A?style=for-the-badge" alt="01 Overview"/></a>
-<a href="#system-architecture"><img src="https://img.shields.io/badge/02_ARCHITECTURE-0F172A?style=for-the-badge" alt="02 Architecture"/></a>
-<a href="#model-performance"><img src="https://img.shields.io/badge/03_PERFORMANCE-0F172A?style=for-the-badge" alt="03 Performance"/></a>
-<a href="#visual-results"><img src="https://img.shields.io/badge/04_RESULTS-0F172A?style=for-the-badge" alt="04 Results"/></a>
-<a href="#tech-stack"><img src="https://img.shields.io/badge/05_TECHNOLOGY-0F172A?style=for-the-badge" alt="05 Technology"/></a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?center=true&vCenter=true&font=JetBrains+Mono&weight=500&size=13&duration=3000&pause=1200&color=22D3EE&width=700&lines=DenseNet121+%7C+Transfer+Learning;YOLO+%7C+Tumor+Localization;Segment+Anything+Model+%7C+Segmentation;97%25+Classification+Accuracy+%7C+1%2C083+Samples" alt="NeuroScan Highlights"/>
-
-<br/>
-
+<!-- Tech Stack Badges -->
 <p>
   <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
@@ -33,17 +48,19 @@
   <img src="https://img.shields.io/badge/YOLO-7C3AED?style=flat-square" alt="YOLO"/>
   <img src="https://img.shields.io/badge/SAM-6366F1?style=flat-square" alt="SAM"/>
   <img src="https://img.shields.io/badge/OpenCV-16A34A?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/>
-  <img src="https://img.shields.io/badge/Accuracy-97%25-10B981?style=flat-square" alt="97% Accuracy"/>
-  <img src="https://img.shields.io/badge/Best_ROC--AUC-0.999-0EA5E9?style=flat-square" alt="0.999 ROC-AUC"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+  <img src="https://img.shields.io/badge/Flask-0F172A?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
 </p>
 
-<br/>
-
-| Accuracy | Evaluation Set | Target Classes | Best ROC-AUC |
-| :---: | :---: | :---: | :---: |
-| **`97%`** | **`1,083` MRIs** | **`4` Classes** | **`0.999`** |
+<!-- Author CTA -->
+<p>
+  <a href="https://github.com/Yogesh-w7">
+    <img src="https://img.shields.io/badge/VIEW_GITHUB_PROFILE-Yogesh--w7-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
+  </a>
+</p>
 
 </div>
+
 
 ---
 
